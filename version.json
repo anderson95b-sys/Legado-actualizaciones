@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 6,
-    "archivo": "parches/2.5/parche-6.pck",
-    "tamano": 5633812,
-    "sha256": "a23ea65d021d7db507ba72de805735daf2b511dd0026433fed862ada0e920866",
-    "notas": "Granjas con parcelas aradas y cultivos que se ven; ampliar granjas; corral con ovejas, vacas, caballos y gallinas (oficio pastor); los aldeanos te hacen preguntas y te invitan a sus casas; el alcalde ya no atraviesa casas y entra a edificios públicos; fiestas con baile y tambores; árboles con viento; Guía del pueblo (qué hacer, recursos por día, menús explicados)."
+    "numero": 7,
+    "archivo": "parches/2.5/parche-7.pck",
+    "tamano": 5652716,
+    "sha256": "d77e305f66f5d5b6a1a4b041b9555381c6e66d9f09b66d2e89a41b360cb700fd",
+    "notas": "Menús más simples: barra chica arriba, minimapa, menú a la izquierda (Construir, Gente, Inventos, Progreso, Alcalde) y Construir con todo lo que existe. Día de 5 minutos y noche de 2, noche más clara, antorchas en los caminos y el alcalde con su antorcha."
   }
 }
