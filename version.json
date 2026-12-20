@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 4,
-    "archivo": "parches/2.5/parche-4.pck",
-    "tamano": 270492,
-    "sha256": "a3848e72ecf117423f9999536577aa7773cdefa7fe257cef22cae8deacf1192b",
-    "notas": "Construir con terreno verde/rojo, mover edificios, caminar y girar a la vez, reinicio automático al actualizar"
+    "numero": 5,
+    "archivo": "parches/2.5/parche-5.pck",
+    "tamano": 293456,
+    "sha256": "a5c37161f82a5ff43f25976ec992ccf10625cfbbf89467d49bbac4699058aa47",
+    "notas": "Gráficos más realistas: cielo con nubes, luz natural, pasto tupido con viento cerca de donde miras, suelo y agua mejorados"
   }
 }
