@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 2,
-    "archivo": "parches/2.5/parche-2.pck",
-    "tamano": 133872,
-    "sha256": "c50e439c04f1d1b7bf8377dbbe00973564c00e231f658f67115c85464aa734df",
-    "notas": "Lo que tocas ahora brilla, colores más vivos y anuncio grande en los eventos."
+    "numero": 3,
+    "archivo": "parches/2.5/parche-3.pck",
+    "tamano": 246684,
+    "sha256": "1f11882dd7186fc9b1260cb668d8a314c938935d7baec17b2e63c15311e73a28",
+    "notas": "Mira con los ojos de tu gente, maneja al alcalde como tu personaje, y ahora nadan, usan balsa o cruzan por puentes nuevos."
   }
 }
