@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 3,
-    "archivo": "parches/2.5/parche-3.pck",
-    "tamano": 246684,
-    "sha256": "1f11882dd7186fc9b1260cb668d8a314c938935d7baec17b2e63c15311e73a28",
-    "notas": "Mira con los ojos de tu gente, maneja al alcalde como tu personaje, y ahora nadan, usan balsa o cruzan por puentes nuevos."
+    "numero": 4,
+    "archivo": "parches/2.5/parche-4.pck",
+    "tamano": 270492,
+    "sha256": "a3848e72ecf117423f9999536577aa7773cdefa7fe257cef22cae8deacf1192b",
+    "notas": "Construir con terreno verde/rojo, mover edificios, caminar y girar a la vez, reinicio automático al actualizar"
   }
 }
