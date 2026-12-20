@@ -1,1 +1,9 @@
-{}
+{
+  "2.5": {
+    "numero": 1,
+    "archivo": "parches/2.5/parche-1.pck",
+    "tamano": 5404,
+    "sha256": "a9828bda8c2b091f87a7aa8bdc40c882f9f6e4a7c100cd34971120acb92b1e36",
+    "notas": "Ahora el juego te avisa cuando se pone una actualización."
+  }
+}
