@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 5,
-    "archivo": "parches/2.5/parche-5.pck",
-    "tamano": 293456,
-    "sha256": "a5c37161f82a5ff43f25976ec992ccf10625cfbbf89467d49bbac4699058aa47",
-    "notas": "Gráficos más realistas: cielo con nubes, luz natural, pasto tupido con viento cerca de donde miras, suelo y agua mejorados"
+    "numero": 6,
+    "archivo": "parches/2.5/parche-6.pck",
+    "tamano": 5633812,
+    "sha256": "a23ea65d021d7db507ba72de805735daf2b511dd0026433fed862ada0e920866",
+    "notas": "Granjas con parcelas aradas y cultivos que se ven; ampliar granjas; corral con ovejas, vacas, caballos y gallinas (oficio pastor); los aldeanos te hacen preguntas y te invitan a sus casas; el alcalde ya no atraviesa casas y entra a edificios públicos; fiestas con baile y tambores; árboles con viento; Guía del pueblo (qué hacer, recursos por día, menús explicados)."
   }
 }
