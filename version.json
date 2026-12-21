@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 8,
-    "archivo": "parches/2.5/parche-8.pck",
-    "tamano": 5658880,
-    "sha256": "f285e8b19dec459f950dc5e2a0981a9d0c33103c00217f240fccd870b727a0ba",
-    "notas": "Paredes de verdad: ya no se atraviesan los edificios ni se ven transparentes. Se entra solo por la puerta (una flecha la marca) y adentro sale quién trabaja ahí y el botón Salir por la puerta. La cámara no se mete en las casas."
+    "numero": 9,
+    "archivo": "parches/2.5/parche-9.pck",
+    "tamano": 5676220,
+    "sha256": "a60ff64fca7acf0f09c7a93584816e91bb4c7e1dc295820de297405708434202",
+    "notas": "El alcalde ayuda a trabajar: botón Ayudar para talar, picar, recoger, cosechar, construir, sacar minerales, explorar y pensar inventos. Charla cara a cara con gestos. Seguir a un aldeano con la cámara detrás."
   }
 }
