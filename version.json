@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 7,
-    "archivo": "parches/2.5/parche-7.pck",
-    "tamano": 5652716,
-    "sha256": "d77e305f66f5d5b6a1a4b041b9555381c6e66d9f09b66d2e89a41b360cb700fd",
-    "notas": "Menús más simples: barra chica arriba, minimapa, menú a la izquierda (Construir, Gente, Inventos, Progreso, Alcalde) y Construir con todo lo que existe. Día de 5 minutos y noche de 2, noche más clara, antorchas en los caminos y el alcalde con su antorcha."
+    "numero": 8,
+    "archivo": "parches/2.5/parche-8.pck",
+    "tamano": 5658880,
+    "sha256": "f285e8b19dec459f950dc5e2a0981a9d0c33103c00217f240fccd870b727a0ba",
+    "notas": "Paredes de verdad: ya no se atraviesan los edificios ni se ven transparentes. Se entra solo por la puerta (una flecha la marca) y adentro sale quién trabaja ahí y el botón Salir por la puerta. La cámara no se mete en las casas."
   }
 }
