@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 9,
-    "archivo": "parches/2.5/parche-9.pck",
-    "tamano": 5676220,
-    "sha256": "a60ff64fca7acf0f09c7a93584816e91bb4c7e1dc295820de297405708434202",
-    "notas": "El alcalde ayuda a trabajar: botón Ayudar para talar, picar, recoger, cosechar, construir, sacar minerales, explorar y pensar inventos. Charla cara a cara con gestos. Seguir a un aldeano con la cámara detrás."
+    "numero": 10,
+    "archivo": "parches/2.5/parche-10.pck",
+    "tamano": 8284904,
+    "sha256": "433ea32f56958629ae004edcc40cafdfb9085e3eff9fc88e45b14af579d3706a",
+    "notas": "Venados en la pradera y cacería completa (acechar, tirar la lanza, carnear y llevar la carne); el alcalde también caza; pescar con caña, nadar a brazadas, arar con azada, bailar, tambores y grupos que conversan"
   }
 }
