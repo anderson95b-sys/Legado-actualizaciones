@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 17,
-    "archivo": "parches/2.5/parche-17.pck",
-    "tamano": 24943696,
-    "sha256": "967d37688286dea8a3521fe0167434fcc40b9efc6ab0728cdb1d033a562921c3",
-    "notas": "Animales en el valle: caballos salvajes, lobos, oso, jabalíes, zorros, liebres, cabras, patos, garzas y peces. El alcalde puede pescar y domar caballos."
+    "numero": 18,
+    "archivo": "parches/2.5/parche-18.pck",
+    "tamano": 24951600,
+    "sha256": "7336828b177bd1070555931f8287ce689901a253edcfcf2cae6076c58396a47b",
+    "notas": "La Edad de Piedra es ahora una sola historia: 64 misiones conectadas entre caminos, con animales y misiones cortas."
   }
 }
