@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 23,
-    "archivo": "parches/2.5/parche-23.pck",
-    "tamano": 25005052,
-    "sha256": "431ce559dcdb87aca7753d1fa77c927138de000edc34d4639cde6bd63b2ec04e",
-    "notas": "Familias y fiestas: nombres, parejas con fiesta de unión, bebés con sus padres y fiestas del calendario."
+    "numero": 24,
+    "archivo": "parches/2.5/parche-24.pck",
+    "tamano": 25007292,
+    "sha256": "171cc2f706efcbc7022532c1d08d0918e0e92aabe6c4ce936b7201cee839bd5f",
+    "notas": "La gente rodea las casas en vez de atravesarlas; los nombres del mapa grande ya no se enciman."
   }
 }
