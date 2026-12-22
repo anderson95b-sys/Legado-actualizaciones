@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 13,
-    "archivo": "parches/2.5/parche-13.pck",
-    "tamano": 8346568,
-    "sha256": "417536e4bc6093facf3fe40847c2643579cc0d306bad91bf0e8840e6ab818814",
-    "notas": "Menús nuevos: botones abajo donde llega el pulgar, Construir como cajón abajo, Progreso con 5 pestañas de carpeta, avisos en el sobre y ayuda en Ajustes"
+    "numero": 14,
+    "archivo": "parches/2.5/parche-14.pck",
+    "tamano": 8375908,
+    "sha256": "c20170cae462b2521984a9de376ee2a81bb98929e6e6a54c4555ea818b33c167",
+    "notas": "Fase G: orden del día del alcalde, peticiones del pueblo con plazo y premio, y decisiones del consejo"
   }
 }
