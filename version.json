@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 22,
-    "archivo": "parches/2.5/parche-22.pck",
-    "tamano": 24994400,
-    "sha256": "deeeed47739b1ebfa2a97a0bda6dbb3ae07b06b3c7e70a6d241d1a65e108d93c",
-    "notas": "Niños de verdad: cuerpo de niño según la edad y juegan alrededor del fuego."
+    "numero": 23,
+    "archivo": "parches/2.5/parche-23.pck",
+    "tamano": 25005052,
+    "sha256": "431ce559dcdb87aca7753d1fa77c927138de000edc34d4639cde6bd63b2ec04e",
+    "notas": "Familias y fiestas: nombres, parejas con fiesta de unión, bebés con sus padres y fiestas del calendario."
   }
 }
