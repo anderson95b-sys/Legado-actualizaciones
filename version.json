@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 11,
-    "archivo": "parches/2.5/parche-11.pck",
-    "tamano": 8308484,
-    "sha256": "69e47e8e6765439f3ca4e5ed8d61c89687a464b170ba00c0b696d060404b4f3f",
-    "notas": "Expediciones: manda brigadas a explorar y vuelven con minerales, comida, historias o gente nueva (Progreso → Expediciones y la Crónica del pueblo). Cada casa nueva trae una familia que llega caminando; máximo de 200 personas en la Edad de Piedra"
+    "numero": 12,
+    "archivo": "parches/2.5/parche-12.pck",
+    "tamano": 8342648,
+    "sha256": "7907598561a2230d4eea805d2201d110165848d998d8800ce46d14d485be4580",
+    "notas": "Tala de verdad: el hacha pega en el tronco y el árbol se achica hasta un retoño que vuelve a crecer. La lanza queda clavada con una manchita roja. Los venados nadan al cruzar el agua. Al tocar el minimapa se abre una ventanita con el mapa completo: zonas con nombre, minerales con su dibujito y ruta dorada hasta donde quieras ir"
   }
 }
