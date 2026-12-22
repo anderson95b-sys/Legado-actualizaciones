@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 14,
-    "archivo": "parches/2.5/parche-14.pck",
-    "tamano": 8375908,
-    "sha256": "c20170cae462b2521984a9de376ee2a81bb98929e6e6a54c4555ea818b33c167",
-    "notas": "Fase G: orden del día del alcalde, peticiones del pueblo con plazo y premio, y decisiones del consejo"
+    "numero": 15,
+    "archivo": "parches/2.5/parche-15.pck",
+    "tamano": 8421032,
+    "sha256": "57308f61caec69eba7737ef46fd33f498f0aab1db5c005ded6916d2df161073b",
+    "notas": "Historia por caminos: 30 misiones en la Edad de Piedra, buscar cosas con el alcalde, brigadas a lugares, el saber sale de lo que haces. Minimapa redondo y bonito, mapa sin botones + y −, camino en puntitos."
   }
 }
