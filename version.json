@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 19,
-    "archivo": "parches/2.5/parche-19.pck",
-    "tamano": 24956032,
-    "sha256": "ed28d34c430625ab01287004d844ecae3fbb5d9483bc72ba4c589811ba1cdc0a",
-    "notas": "Para pasar de Edad ahora hacen falta caminos, puentes, casas, relaciones con la gente y servicios."
+    "numero": 20,
+    "archivo": "parches/2.5/parche-20.pck",
+    "tamano": 24964364,
+    "sha256": "b35f9e4ffe7f6d39ab95265dc4237f4c3c415408c2974ea1cdb497b09e28fbd1",
+    "notas": "Las actualizaciones se ponen sin cerrar el juego, aviso de novedades que se queda hasta leerlo, y explicaciones de cómo cumplir cada requisito."
   }
 }
