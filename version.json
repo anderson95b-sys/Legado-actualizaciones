@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 16,
-    "archivo": "parches/2.5/parche-16.pck",
-    "tamano": 8430932,
-    "sha256": "117283280c25ca912639913522e52b30cd6da2e6051f6c066b33b9b455dc10b5",
-    "notas": "La Edad de Piedra ahora tiene 45 misiones y dura como una semana de juego; cada Edad dura más. En Ajustes: Borrar datos y caché."
+    "numero": 17,
+    "archivo": "parches/2.5/parche-17.pck",
+    "tamano": 24943696,
+    "sha256": "967d37688286dea8a3521fe0167434fcc40b9efc6ab0728cdb1d033a562921c3",
+    "notas": "Animales en el valle: caballos salvajes, lobos, oso, jabalíes, zorros, liebres, cabras, patos, garzas y peces. El alcalde puede pescar y domar caballos."
   }
 }
