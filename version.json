@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 12,
-    "archivo": "parches/2.5/parche-12.pck",
-    "tamano": 8342648,
-    "sha256": "7907598561a2230d4eea805d2201d110165848d998d8800ce46d14d485be4580",
-    "notas": "Tala de verdad: el hacha pega en el tronco y el árbol se achica hasta un retoño que vuelve a crecer. La lanza queda clavada con una manchita roja. Los venados nadan al cruzar el agua. Al tocar el minimapa se abre una ventanita con el mapa completo: zonas con nombre, minerales con su dibujito y ruta dorada hasta donde quieras ir"
+    "numero": 13,
+    "archivo": "parches/2.5/parche-13.pck",
+    "tamano": 8346568,
+    "sha256": "417536e4bc6093facf3fe40847c2643579cc0d306bad91bf0e8840e6ab818814",
+    "notas": "Menús nuevos: botones abajo donde llega el pulgar, Construir como cajón abajo, Progreso con 5 pestañas de carpeta, avisos en el sobre y ayuda en Ajustes"
   }
 }
