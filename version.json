@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 15,
-    "archivo": "parches/2.5/parche-15.pck",
-    "tamano": 8421032,
-    "sha256": "57308f61caec69eba7737ef46fd33f498f0aab1db5c005ded6916d2df161073b",
-    "notas": "Historia por caminos: 30 misiones en la Edad de Piedra, buscar cosas con el alcalde, brigadas a lugares, el saber sale de lo que haces. Minimapa redondo y bonito, mapa sin botones + y −, camino en puntitos."
+    "numero": 16,
+    "archivo": "parches/2.5/parche-16.pck",
+    "tamano": 8430932,
+    "sha256": "117283280c25ca912639913522e52b30cd6da2e6051f6c066b33b9b455dc10b5",
+    "notas": "La Edad de Piedra ahora tiene 45 misiones y dura como una semana de juego; cada Edad dura más. En Ajustes: Borrar datos y caché."
   }
 }
