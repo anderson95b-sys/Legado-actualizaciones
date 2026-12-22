@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 18,
-    "archivo": "parches/2.5/parche-18.pck",
-    "tamano": 24951600,
-    "sha256": "7336828b177bd1070555931f8287ce689901a253edcfcf2cae6076c58396a47b",
-    "notas": "La Edad de Piedra es ahora una sola historia: 64 misiones conectadas entre caminos, con animales y misiones cortas."
+    "numero": 19,
+    "archivo": "parches/2.5/parche-19.pck",
+    "tamano": 24956032,
+    "sha256": "ed28d34c430625ab01287004d844ecae3fbb5d9483bc72ba4c589811ba1cdc0a",
+    "notas": "Para pasar de Edad ahora hacen falta caminos, puentes, casas, relaciones con la gente y servicios."
   }
 }
