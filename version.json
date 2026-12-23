@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 25,
-    "archivo": "parches/2.5/parche-25.pck",
-    "tamano": 25263128,
-    "sha256": "5f3071e859e8bc735f65dfed311eb022e689df36abc4e985343f81f28da95e61",
-    "notas": "Seis libros nuevos: Construir, Población, Investigar, Pueblo, Explorar y Misiones"
+    "numero": 26,
+    "archivo": "parches/2.5/parche-26.pck",
+    "tamano": 25583132,
+    "sha256": "3aedaa37f8e81c2e60c7db210aa85a43296d06a2e1861ecfa6dce233aea0ce5f",
+    "notas": "Movimientos de personas reales: hachar, picar, martillar, arar, recoger, pescar, lanzar y tambor"
   }
 }
