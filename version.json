@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 27,
-    "archivo": "parches/2.5/parche-27.pck",
-    "tamano": 25594496,
-    "sha256": "c4cb4e99c7cf4dfd0ed4c48afb18e70978cb70e25e9bce9c6ea696376dc554c6",
-    "notas": "Obras que se ven avanzar: terreno marcado, el edificio sube por hileras, andamios y la carpa con palos primero"
+    "numero": 28,
+    "archivo": "parches/2.5/parche-28.pck",
+    "tamano": 25610048,
+    "sha256": "b08de0276f54415053dc6bc2a86c83656ffa8c098d972a8d3cd83d96a06ea99b",
+    "notas": "Animales que se mueven de verdad: patas al paso, trote y galope, pastan con la cabeza en el suelo, cola y respiración"
   }
 }
