@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 28,
-    "archivo": "parches/2.5/parche-28.pck",
-    "tamano": 25610048,
-    "sha256": "b08de0276f54415053dc6bc2a86c83656ffa8c098d972a8d3cd83d96a06ea99b",
-    "notas": "Animales que se mueven de verdad: patas al paso, trote y galope, pastan con la cabeza en el suelo, cola y respiración"
+    "numero": 29,
+    "archivo": "parches/2.5/parche-29.pck",
+    "tamano": 25617600,
+    "sha256": "4fb7b7a7e6a1e83d06e774ea32ff64aa4bb7fa3c853492b53c481f46f15dcde1",
+    "notas": "Tala como en la vida real: cuña en el tronco, el árbol cae, rebota con polvo y queda el tocón"
   }
 }
