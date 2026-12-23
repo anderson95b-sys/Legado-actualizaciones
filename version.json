@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 29,
-    "archivo": "parches/2.5/parche-29.pck",
-    "tamano": 25617600,
-    "sha256": "4fb7b7a7e6a1e83d06e774ea32ff64aa4bb7fa3c853492b53c481f46f15dcde1",
-    "notas": "Tala como en la vida real: cuña en el tronco, el árbol cae, rebota con polvo y queda el tocón"
+    "numero": 30,
+    "archivo": "parches/2.5/parche-30.pck",
+    "tamano": 25628340,
+    "sha256": "95651ee1e40cf6e8b6f20e8c4ff1987b3b0ba7cbe8ccc3035ea5bea22b7ba9d7",
+    "notas": "Agua que corre de verdad: el río baja con espuma y hojas, quien nada deja estela, salpicones y peces que saltan"
   }
 }
