@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 30,
-    "archivo": "parches/2.5/parche-30.pck",
-    "tamano": 25628340,
-    "sha256": "95651ee1e40cf6e8b6f20e8c4ff1987b3b0ba7cbe8ccc3035ea5bea22b7ba9d7",
-    "notas": "Agua que corre de verdad: el río baja con espuma y hojas, quien nada deja estela, salpicones y peces que saltan"
+    "numero": 31,
+    "archivo": "parches/2.5/parche-31.pck",
+    "tamano": 25634452,
+    "sha256": "c4b1619761953ed959043fcb809d5d31950f1ea1c7cefa215dcc2f5ec26f5889",
+    "notas": "Las manos del alcalde: en modo ojos ves sus brazos y manos con la herramienta mientras trabaja"
   }
 }
