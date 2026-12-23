@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 26,
-    "archivo": "parches/2.5/parche-26.pck",
-    "tamano": 25583132,
-    "sha256": "3aedaa37f8e81c2e60c7db210aa85a43296d06a2e1861ecfa6dce233aea0ce5f",
-    "notas": "Movimientos de personas reales: hachar, picar, martillar, arar, recoger, pescar, lanzar y tambor"
+    "numero": 27,
+    "archivo": "parches/2.5/parche-27.pck",
+    "tamano": 25594496,
+    "sha256": "c4cb4e99c7cf4dfd0ed4c48afb18e70978cb70e25e9bce9c6ea696376dc554c6",
+    "notas": "Obras que se ven avanzar: terreno marcado, el edificio sube por hileras, andamios y la carpa con palos primero"
   }
 }
