@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 31,
-    "archivo": "parches/2.5/parche-31.pck",
-    "tamano": 25634452,
-    "sha256": "c4b1619761953ed959043fcb809d5d31950f1ea1c7cefa215dcc2f5ec26f5889",
-    "notas": "Las manos del alcalde: en modo ojos ves sus brazos y manos con la herramienta mientras trabaja"
+    "numero": 32,
+    "archivo": "parches/2.5/parche-32.pck",
+    "tamano": 25653176,
+    "sha256": "b778bad28afaab9e71f4fde6c020e4ee225e6dfdaf388cb6a23f2bd39fd01fb8",
+    "notas": "Los aldeanos te guían: cada misión nueva te la cuenta alguien del pueblo, Muéstrame señala qué tocar, misiones nuevas de piedra, veta, nadar y seguir"
   }
 }
