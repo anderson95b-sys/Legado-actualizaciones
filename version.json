@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 33,
-    "archivo": "parches/2.5/parche-33.pck",
-    "tamano": 25692800,
-    "sha256": "37786660834f0bf0ef7a64fde8775e59a029a1bf10d74ce2d89f8a78c9ffbf81",
-    "notas": "Fuego de verdad (llamas, chispas, humo y luz que titila), arco y flechas para los cazadores, ventanas de los aldeanos con ✕ y botón de encargos, liebre a saltos y cuello de los animales al pastar"
+    "numero": 34,
+    "archivo": "parches/2.5/parche-34.pck",
+    "tamano": 25783264,
+    "sha256": "71f2d10ce9b7e243f0821e60c4a79cd4d8fcb092a05c9d3a225b6c012b3ded16",
+    "notas": "Gestos de personas reales: hablar, escuchar, carnear en cuclillas y cargar con peso"
   }
 }
