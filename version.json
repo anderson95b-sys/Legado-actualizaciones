@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 35,
-    "archivo": "parches/2.5/parche-35.pck",
-    "tamano": 43099596,
-    "sha256": "f58c48c2bcda727e04bb63c810f317abd392d5e5f35c9e1618882b8f61b34247",
-    "notas": "Casas de la Edad de Piedra: tiendas de cuero, casas de corteza, taller, mina y muelle reales, tierra pisada y señales de luz"
+    "numero": 36,
+    "archivo": "parches/2.5/parche-36.pck",
+    "tamano": 43099212,
+    "sha256": "a3fb3113030e1d9e192eb0961c76c0f9e4ee91fa1ce48a6151c31a0513d1bc8f",
+    "notas": "Sin letreros flotando: lucecitas para mejorar, círculo del alcalde y señales de luz"
   }
 }
