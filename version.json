@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 41,
-    "archivo": "parches/2.5/parche-41.pck",
-    "tamano": 48894380,
-    "sha256": "e59d0c2bfa6a3cc416c95b17bebfc394fc899361b507a51e81e43ea463746570",
-    "notas": "Charlas vivas con la gente"
+    "numero": 42,
+    "archivo": "parches/2.5/parche-42.pck",
+    "tamano": 48898060,
+    "sha256": "5df772ad5cbacc358c39c3f3147038737ba87613f51f823f5921cb2d0f4a370d",
+    "notas": "Mapa con mar de verdad y minimapa tipo brújula"
   }
 }
