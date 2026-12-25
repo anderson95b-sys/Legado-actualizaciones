@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 38,
-    "archivo": "parches/2.5/parche-38.pck",
-    "tamano": 48855908,
-    "sha256": "1defc276769289ddf819faa04f951924d01eaf829d070c406012bcd2322b4734",
-    "notas": "Ríos y montañas de verdad: orillas curvas, arena mojada, roca con nieve y bruma azulada"
+    "numero": 39,
+    "archivo": "parches/2.5/parche-39.pck",
+    "tamano": 48864836,
+    "sha256": "39766f9179a15540285593ab70681db23d65a884cdaeb688bc24e6fe167e1904",
+    "notas": "Cada persona es única: piel, pelo, ropa y estatura propias"
   }
 }
