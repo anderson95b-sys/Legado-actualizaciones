@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 39,
-    "archivo": "parches/2.5/parche-39.pck",
-    "tamano": 48864836,
-    "sha256": "39766f9179a15540285593ab70681db23d65a884cdaeb688bc24e6fe167e1904",
-    "notas": "Cada persona es única: piel, pelo, ropa y estatura propias"
+    "numero": 40,
+    "archivo": "parches/2.5/parche-40.pck",
+    "tamano": 48880120,
+    "sha256": "75b593f2708ab90587440973f162258a4e994599d2a3d01fd06dae368b4fb54a",
+    "notas": "El alcalde trabaja de verdad: bayas, tala y botones nuevos"
   }
 }
