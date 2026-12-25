@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 36,
-    "archivo": "parches/2.5/parche-36.pck",
-    "tamano": 43099212,
-    "sha256": "a3fb3113030e1d9e192eb0961c76c0f9e4ee91fa1ce48a6151c31a0513d1bc8f",
-    "notas": "Sin letreros flotando: lucecitas para mejorar, círculo del alcalde y señales de luz"
+    "numero": 37,
+    "archivo": "parches/2.5/parche-37.pck",
+    "tamano": 48850020,
+    "sha256": "ddec477f3bf15fb0ceb6ab7a629fc35e8c10adff7bf9fb3e6e63e6a32c458fad",
+    "notas": "El campo tiene vida: flores, helechos, piedritas, pájaros, mariposas y luciérnagas"
   }
 }
