@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 40,
-    "archivo": "parches/2.5/parche-40.pck",
-    "tamano": 48880120,
-    "sha256": "75b593f2708ab90587440973f162258a4e994599d2a3d01fd06dae368b4fb54a",
-    "notas": "El alcalde trabaja de verdad: bayas, tala y botones nuevos"
+    "numero": 41,
+    "archivo": "parches/2.5/parche-41.pck",
+    "tamano": 48894380,
+    "sha256": "e59d0c2bfa6a3cc416c95b17bebfc394fc899361b507a51e81e43ea463746570",
+    "notas": "Charlas vivas con la gente"
   }
 }
