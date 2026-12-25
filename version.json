@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 37,
-    "archivo": "parches/2.5/parche-37.pck",
-    "tamano": 48850020,
-    "sha256": "ddec477f3bf15fb0ceb6ab7a629fc35e8c10adff7bf9fb3e6e63e6a32c458fad",
-    "notas": "El campo tiene vida: flores, helechos, piedritas, pájaros, mariposas y luciérnagas"
+    "numero": 38,
+    "archivo": "parches/2.5/parche-38.pck",
+    "tamano": 48855908,
+    "sha256": "1defc276769289ddf819faa04f951924d01eaf829d070c406012bcd2322b4734",
+    "notas": "Ríos y montañas de verdad: orillas curvas, arena mojada, roca con nieve y bruma azulada"
   }
 }
