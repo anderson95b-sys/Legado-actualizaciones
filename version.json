@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 42,
-    "archivo": "parches/2.5/parche-42.pck",
-    "tamano": 48898060,
-    "sha256": "5df772ad5cbacc358c39c3f3147038737ba87613f51f823f5921cb2d0f4a370d",
-    "notas": "Mapa con mar de verdad y minimapa tipo brújula"
+    "numero": 43,
+    "archivo": "parches/2.5/parche-43.pck",
+    "tamano": 48900876,
+    "sha256": "85f9c4864c73515fd54f39eb9403578bd6652ccb95d9e6814ee81a850157121d",
+    "notas": "Menús a pantalla completa"
   }
 }
