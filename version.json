@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 48,
-    "archivo": "parches/2.5/parche-48.pck",
-    "tamano": 48947744,
-    "sha256": "4b88a308ba718cc893ae29a74cd2b07acd1df00f4c39eafc7a411f62e662edf9",
-    "notas": "Menús más amplios y cámara suave"
+    "numero": 49,
+    "archivo": "parches/2.5/parche-49.pck",
+    "tamano": 52823824,
+    "sha256": "7e456b9ff4b1fd6be5b575f8424498f5faba7d747d0878192550d554d83093b1",
+    "notas": "Imagen nítida y sonido nuevo"
   }
 }
