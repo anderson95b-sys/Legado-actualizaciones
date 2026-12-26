@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 45,
-    "archivo": "parches/2.5/parche-45.pck",
-    "tamano": 48908668,
-    "sha256": "a32c6e80a3818f7ba73863156c0ed4ea1835da8ee8d80b73db7817c2c1f55dc1",
-    "notas": "Caminos de tierra y leña"
+    "numero": 46,
+    "archivo": "parches/2.5/parche-46.pck",
+    "tamano": 48912924,
+    "sha256": "72cd7f8ec1b58726d539d99f5905788f3e1c7c51529a627d44aa78057c867b03",
+    "notas": "Humo y hojas"
   }
 }
