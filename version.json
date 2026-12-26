@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 44,
-    "archivo": "parches/2.5/parche-44.pck",
-    "tamano": 48902652,
-    "sha256": "f302f196cf6650b877423ca7bc46001575a48bfd919d6549f8c58b2ecb4a6f8b",
-    "notas": "Luz dorada y un río de verdad"
+    "numero": 45,
+    "archivo": "parches/2.5/parche-45.pck",
+    "tamano": 48908668,
+    "sha256": "a32c6e80a3818f7ba73863156c0ed4ea1835da8ee8d80b73db7817c2c1f55dc1",
+    "notas": "Caminos de tierra y leña"
   }
 }
