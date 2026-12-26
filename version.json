@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 43,
-    "archivo": "parches/2.5/parche-43.pck",
-    "tamano": 48900876,
-    "sha256": "85f9c4864c73515fd54f39eb9403578bd6652ccb95d9e6814ee81a850157121d",
-    "notas": "Menús a pantalla completa"
+    "numero": 44,
+    "archivo": "parches/2.5/parche-44.pck",
+    "tamano": 48902652,
+    "sha256": "f302f196cf6650b877423ca7bc46001575a48bfd919d6549f8c58b2ecb4a6f8b",
+    "notas": "Luz dorada y un río de verdad"
   }
 }
