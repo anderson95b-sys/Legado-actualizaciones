@@ -1,9 +1,9 @@
 {
   "2.5": {
-    "numero": 47,
-    "archivo": "parches/2.5/parche-47.pck",
-    "tamano": 48941068,
-    "sha256": "a157db91797470f8e7bcaf11751e014f533468ba06f969ec21c73fc04c79df16",
-    "notas": "La gente cumple lo que dice"
+    "numero": 48,
+    "archivo": "parches/2.5/parche-48.pck",
+    "tamano": 48947744,
+    "sha256": "4b88a308ba718cc893ae29a74cd2b07acd1df00f4c39eafc7a411f62e662edf9",
+    "notas": "Menús más amplios y cámara suave"
   }
 }
